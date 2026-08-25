@@ -1,0 +1,11 @@
+You likely already have a client/ folder (Vite + React) since you built the UI mockup.
+These files just need two extra packages installed into that existing project:
+
+  npm install axios react-router-dom
+
+Then drop these files into your existing client/src/ folder, keeping the same paths:
+  src/api/axios.js
+  src/context/AuthContext.jsx
+  src/pages/Login.jsx
+  src/pages/Signup.jsx
+  src/App.jsx   (merge with your existing App.jsx — see README)
